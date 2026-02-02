@@ -1,0 +1,55 @@
+
+  .footer {
+    background-color: var(--foreground);
+    color: white;
+    padding: 5rem 0 2rem;
+    font-family: var(--font-sans);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  
+  .footer-col h4 {
+     font-size: 1.1rem;
+     font-weight: 700;
+     margin-bottom: 1.5rem;
+     color: #fdfbf7; /* Cream/White */
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .footer-links a {
+    color: #d1d5db; /* Gray-300 */
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .footer-links a:hover {
+    color: var(--secondary); /* Gold */
+  }
+  
+  .footer-bottom {
+     padding-top: 1rem;
+     color: #9ca3af;
+     font-size: 0.85rem;
+     text-align: left; /* Image shows copyright on left? Default is usually center or split. Image shows left. */
+  }
+  
+  @media (max-width: 768px) {
+     .footer {
+       padding: 3rem 0 2rem;
+     }
+     .footer-grid {
+       gap: 3rem;
+     }
+  }

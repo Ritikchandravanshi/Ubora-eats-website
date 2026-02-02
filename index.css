@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #4a342e; /* Dark Brown (Brand Color) */
+  --primary-hover: #3b2824;
+  --secondary: #fbbf24; /* Gold (Accent) */
+  --background: #fdfbf7; /* Off-white/Cream background */
+  --foreground: #4a342e; /* Dark Brown text */
+  --header-bg: #4a342e;
+  --header-text: #fdfbf7;
+  --muted: #eaddcf; /* Mutex Beige */
+  --muted-foreground: #7d6a64;
+  --border: #dcd0c8;
+  --radius: 0.5rem;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Typography Variables (Mobile-first - Extra Small) */
+  --fs-h1: 1.5rem;      /* 24px */
+  --fs-h2: 1.25rem;     /* 20px */
+  --fs-h3: 1.125rem;    /* 18px */
+  --fs-body: 0.875rem;  /* 14px */
+  --fs-small: 0.75rem;  /* 12px */
+
+  --lh-heading: 1.2;
+  --lh-body: 1.5;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --fs-h1: 2.25rem;   /* 36px */
+    --fs-h2: 1.75rem;   /* 28px */
+    --fs-h3: 1.375rem;  /* 22px */
+    --fs-body: 1.0625rem; /* 17px */
+    --lh-heading: 1.3;
+    --lh-body: 1.5;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--background);
+  color: var(--foreground);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-weight: var(--fw-regular);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, .h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-bold);
+}
+
+h2, .h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-semibold);
+}
+
+h3, .h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-semibold);
+}
+
+p {
+  font-size: var(--fs-body);
+  margin-bottom: 1rem;
+}
+
+small, .text-small {
+  font-size: var(--fs-small);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-bold);
+  text-align: center;
+  margin-bottom: 3rem;
+  letter-spacing: -0.02em;
+  line-height: var(--lh-heading);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  background-color: var(--muted);
+}

@@ -1,0 +1,93 @@
+
+        .header {
+          background-color: var(--header-bg);
+          color: var(--header-text);
+          padding: 1rem 0;
+          position: sticky;
+          top: 0;
+          z-index: 100;
+          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        }
+
+        /* Logo Styles */
+        .logo-container {
+          display: flex;
+          align-items: center;
+        }
+        .logo-img {
+          height: 90px; /* Increased size */
+          width: auto;
+          /* Removed border and radius for a cleaner look */
+          /* border-radius: 50%; */ 
+          /* border: 2px solid var(--secondary); */
+          transition: transform 0.2s;
+        }
+        .logo-img:hover {
+          transform: scale(1.05);
+        }
+
+        /* Desktop Nav Styles */
+        .desktop-nav {
+          display: none;
+          align-items: center;
+          gap: 2rem;
+        }
+        .nav-link {
+          font-weight: 600;
+          font-size: 0.95rem;
+          color: white;
+          text-decoration: none;
+          transition: color 0.2s;
+        }
+        .nav-link:hover {
+          text-decoration: underline;
+        }
+
+
+
+        /* Mobile Styles */
+        .mobile-toggle {
+          display: block;
+          background: none;
+          border: none;
+          cursor: pointer;
+        }
+        .mobile-nav {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          background-color: var(--header-bg);
+          padding: 1.5rem;
+          display: flex;
+          flex-direction: column;
+          gap: 1.25rem;
+          border-top: 1px solid rgba(255,255,255,0.1);
+          box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .mobile-link {
+          color: white;
+          font-weight: 600;
+          font-size: 1.1rem;
+          text-align: center;
+        }
+
+
+        @media (min-width: 992px) {
+          .desktop-nav {
+            display: flex;
+          }
+          .mobile-toggle {
+            display: none;
+          }
+          .mobile-nav {
+            display: none;
+          }
+        }
+      

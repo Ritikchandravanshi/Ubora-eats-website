@@ -1,0 +1,123 @@
+.categories-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  min-height: 500px;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.category-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 3rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border-right: 1px solid rgba(0,0,0,0.05);
+}
+
+.category-card:last-child {
+  border-right: none;
+}
+
+.category-pizza,
+.category-burger,
+.category-coffee {
+  background-color: var(--muted);
+}
+
+.category-card:hover {
+  background-color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.category-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  z-index: 2;
+}
+
+.category-image-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.category-img {
+  width: 80%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.4s ease, filter 0.3s ease;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1.1);
+  }
+  50% {
+    transform: translateY(-20px) rotate(2deg) scale(1.1);
+  }
+}
+
+.category-card.active .category-img {
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.25));
+  transform: scale(1.1);
+}
+
+.category-card:hover .category-img {
+  transform: translateY(-5px);
+}
+
+.cat-btn {
+  border-radius: 50px;
+  padding: 0.75rem 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  background-color: var(--primary);
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.cat-btn:hover {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .categories-section {
+    grid-template-columns: repeat(3, 1fr);
+    min-height: 300px;
+    margin-top: -2.5rem; /* Pull up closer to hero wave */
+    position: relative;
+    z-index: 10;
+  }
+  .category-card {
+    min-height: 300px;
+    padding: 1.5rem 0.5rem;
+    border-right: 1px solid rgba(0,0,0,0.05);
+  }
+  .category-card:last-child {
+    border-right: none;
+  }
+  .category-img {
+    width: 90%;
+  }
+  .cat-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+  }
+}
