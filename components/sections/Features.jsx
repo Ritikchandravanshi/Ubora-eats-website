@@ -1,15 +1,18 @@
 import "./Features.css";
 import { Truck, ShieldCheck, Clock, Heart } from 'lucide-react';
 
-const FeatureCard = ({ icon: Icon, title, description }) => (
-  <div className="feature-card">
-    <div className="feature-icon">
-      <Icon size={32} />
+const FeatureCard = ({ icon, title, description }) => {
+  const Icon = icon;
+  return (
+    <div className="feature-card">
+      <div className="feature-icon">
+        <Icon size={32} />
+      </div>
+      <h3 className="feature-title">{title}</h3>
+      <p className="feature-desc">{description}</p>
     </div>
-    <h3 className="feature-title">{title}</h3>
-    <p className="feature-desc">{description}</p>
-  </div>
-);
+  );
+};
 
 export const Features = () => {
   const features = [
